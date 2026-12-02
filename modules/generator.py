@@ -10,15 +10,15 @@ import random
 class PasswordGenerator:
     def __init__(self, length, uppercase=True, lowercase=True, numbers=True, symbols=True, symbols_percentage=100):
         """
-        Initialize the PasswordGenerator class with specified parameters.
+        Initialize the PasswordGenerator class with specified arguments.
 
-        Parameters:
-        - length (int): The length of the generated password.
-        - uppercase (bool): Include uppercase letters in the password.
-        - lowercase (bool): Include lowercase letters in the password.
-        - numbers (bool): Include numbers in the password.
-        - symbols (bool): Include symbols in the password.
-        - symbols_percentage (int): Percentage of symbols to include in the password (default is 100%).
+        Args:
+            length (int): The length of the generated password.
+            uppercase (bool): Include uppercase letters in the password.
+            lowercase (bool): Include lowercase letters in the password.
+            numbers (bool): Include numbers in the password.
+            symbols (bool): Include symbols in the password.
+            symbols_percentage (int): Percentage of symbols to include in the password (default is 100).
         """
 
         # Initialize parameters
@@ -29,7 +29,16 @@ class PasswordGenerator:
         self.symbols = symbols
         self.symbols_percentage = symbols_percentage
     
-    def generate_password(self):
+    def generate_password(self) -> str:
+        """
+        Checks password settings and generates a password string accordingly.
+        
+        Returns:
+            str: The generated password.
+        Raises:
+            ValueError: If no character types are selected.
+        """
+        
         characters = ''
 
         # Include uppercase letters if specified
