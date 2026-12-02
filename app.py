@@ -45,7 +45,14 @@ btn_img_copy = ctk.CTkImage(
 
 # --------------------------------- Functions -------------------------------- #
 # Function that generates password and update app
-def generate_password():
+def generate_password() -> str:
+    """
+    Generate a password based on the user's preferences and update the app's widgets.
+
+    returns:
+        str: The generated password.
+    """
+    
     global password
 
     # Generate password using generator module
@@ -83,8 +90,15 @@ def generate_password():
 
     return password
 
-# Function that maskes sure at least one checkbox is clicked
+# Function that makes sure at least one checkbox is clicked
 def update_checkboxes_state(checkbox):
+    """
+    Update the state of checkboxes to ensure that at least one checkbox is selected.
+
+    Args:
+        checkbox (tk.Checkbutton): The checkbox that was clicked.
+    """
+    
     # Get the current state of the clicked checkbox
     current_state = checkbox.get()
 
