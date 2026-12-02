@@ -2,9 +2,10 @@
 #                            PassGen Evaluate Module                           #
 # ---------------------------------------------------------------------------- #
 
-# This module defines a PasswordEvaluator class that assesses the strength of a
-# given password based on various criteria, including length and character
-# complexity.
+"""
+This module defines a PasswordEvaluator class that assesses the strength of a
+given password based on various criteria, including length and character complexity.
+"""
 
 import string
 
@@ -15,8 +16,8 @@ class PasswordEvaluator:
         """
         Initializes the PasswordEvaluator with the provided password.
 
-        Parameters:
-        - password (str): The password to be evaluated.
+        Args:
+            password (str): The password to be evaluated.
         """
         
         self.password = password
